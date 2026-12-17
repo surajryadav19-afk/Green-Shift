@@ -1,0 +1,12 @@
+model,params,MAE,RMSE,MAPE_%
+Gradient boosting,"{'l2_regularization': 1.0, 'learning_rate': 0.08, 'max_leaf_nodes': 31}",27.082648441348958,35.70727455922525,9.380141439802307
+Gradient boosting,"{'l2_regularization': 1.0, 'learning_rate': 0.08, 'max_leaf_nodes': 15}",27.281812017471896,35.630054557682485,9.424743666916523
+Gradient boosting,"{'l2_regularization': 1.0, 'learning_rate': 0.03, 'max_leaf_nodes': 31}",27.446343478035075,36.01778372388775,9.52420307907623
+Gradient boosting,"{'l2_regularization': 1.0, 'learning_rate': 0.03, 'max_leaf_nodes': 15}",27.687765142813177,36.23029036741516,9.715116589910263
+Random forest,"{'max_features': 0.4, 'min_samples_leaf': 3}",30.40433464508614,39.833988103035765,10.775186396596816
+Random forest,"{'max_features': 0.8, 'min_samples_leaf': 3}",30.487781675040402,40.09129462940747,10.74192109158383
+Random forest,"{'max_features': 0.4, 'min_samples_leaf': 10}",30.56095397220496,39.86105293552871,10.825583882665747
+Random forest,"{'max_features': 0.8, 'min_samples_leaf': 10}",31.131791011487735,40.828750145735334,10.924131066313755
+Ridge regression,{'alpha': 100},32.293556753501065,41.12176111352265,11.673566481978913
+Ridge regression,{'alpha': 10},32.500530486940164,41.147433836206595,11.739413481915866
+Ridge regression,{'alpha': 1},32.5573322982467,41.169345555986304,11.756700103430878

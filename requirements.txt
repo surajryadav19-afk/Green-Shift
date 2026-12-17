@@ -1,0 +1,10 @@
+# Exact versions, so that the results match the report (Python 3.11 to 3.14)
+pandas==2.3.3
+numpy==2.3.5
+scikit-learn==1.7.2
+matplotlib==3.10.8
+joblib==1.5.3
+holidays==0.84
+altair==6.0.0
+streamlit==1.52.2
+pytest==9.0.2

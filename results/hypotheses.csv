@@ -1,0 +1,5 @@
+hypothesis,measure,estimate,low,high
+H1,Error reduction vs same hour yesterday (g/kWh),40.17618153920518,33.67671214537673,46.76054791905232
+H2,Relative CO2 reduction vs monthly timetable (%),5.844050134565126,4.090232579262219,7.664687230219339
+H2,Extra saving vs monthly timetable (percentage points),4.984857201276684,3.345402426864194,6.78365493624296
+H3,Extra saving of any-hour vs night-only charging (percentage points),17.790773162568144,13.616234788391228,21.933743825204083
